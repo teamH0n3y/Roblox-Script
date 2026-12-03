@@ -1,0 +1,1 @@
+Hello! This repository archives old Roblox scripts (Rc7 scripts) in the form of Lua or `require` scripts! I’ll be updating it frequently!
