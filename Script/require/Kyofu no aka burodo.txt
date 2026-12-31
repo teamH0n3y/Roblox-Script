@@ -1,1 +1,0 @@
-require(71551225172306)["Kyofu no aka burodo"]("Name")
